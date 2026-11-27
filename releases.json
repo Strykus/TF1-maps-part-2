@@ -1,0 +1,50 @@
+[
+  {
+    "package": "TF1_Backwater",
+    "mod": "TF1.Backwater",
+    "map": "mp_tf1_backwater",
+    "version": "1.0.0",
+    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Backwater-1.0.0.zip",
+    "sha256": "662d0ef8015cb43410686ea22d970d46b85ec75d10a584e6f4d1a76057d71448"
+  },
+  {
+    "package": "TF1_Boneyard",
+    "mod": "TF1.Boneyard",
+    "map": "mp_tf1_boneyard",
+    "version": "1.0.0",
+    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Boneyard-1.0.0.zip",
+    "sha256": "bf7508ceed4db950cc3a56d3554e99c759ef1de15745de6bc07468433e6d2484"
+  },
+  {
+    "package": "TF1_Corporate",
+    "mod": "TF1.Corporate",
+    "map": "mp_tf1_corporate",
+    "version": "1.0.0",
+    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Corporate-1.0.0.zip",
+    "sha256": "c01261f77f55326e57bb6e9cf21a7e8c83ac056bc51d20cd7d6defef5fbfcde5"
+  },
+  {
+    "package": "TF1_Demeter",
+    "mod": "TF1.O2",
+    "map": "mp_tf1_o2",
+    "version": "1.0.0",
+    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Demeter-1.0.0.zip",
+    "sha256": "292fc9eb7475dc0ea8e45661159770a539511e0d05231d37c19023406e5cad8d"
+  },
+  {
+    "package": "TF1_Smugglers_Cove",
+    "mod": "TF1.SmugglersCove",
+    "map": "mp_tf1_smugglers_cove",
+    "version": "1.0.0",
+    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Smugglers_Cove-1.0.0.zip",
+    "sha256": "ea0f15640f9704ccd4ea0c1bf482dff58d94ccee4f77a02be1b6131d47ade6b2"
+  },
+  {
+    "package": "TF1_Zone_18",
+    "mod": "TF1 Zone 18",
+    "map": "mp_tf1_zone_18",
+    "version": "1.0.0",
+    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Zone_18-1.0.0.zip",
+    "sha256": "1f4aec2f412f74c5c69de5c75a76989e15caa475819b695fa24f5007b52d3b96"
+  }
+]

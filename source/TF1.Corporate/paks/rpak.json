@@ -1,0 +1,6 @@
+{
+  "Aliases": {
+    "mp_tf1_corporate_loadscreen.rpak": "mp_tf1_corporate_art_loadscreen.rpak"
+  },
+  "mp_tf1_corporate_preview.rpak": "^mp_lobby$"
+}

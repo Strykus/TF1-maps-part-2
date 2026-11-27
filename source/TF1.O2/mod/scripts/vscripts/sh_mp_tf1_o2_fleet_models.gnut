@@ -1,0 +1,32 @@
+global function DemeterFleet_Precache
+
+global const asset DEMETER_ANNAPOLIS_FLEETSCALE_1000X = $"models/tf1_e4814c38/4d24f832a8fd142b92982c18.mdl"
+global const asset DEMETER_CAPITAL_SHIP_ARGO_1000X = $"models/tf1_e4814c38/f5708269bbe0f334ef57dc32.mdl"
+global const asset DEMETER_REDEYE_SPACE_CLUSTERA1000X = $"models/tf1_e4814c38/7399d3c2dc0633f544985450.mdl"
+global const asset DEMETER_REDEYE_SPACE_CLUSTERB1000X = $"models/tf1_e4814c38/78e59af6855f7a2ce96ecd91.mdl"
+global const asset DEMETER_REDEYE_SPACE_CLUSTERC1000X = $"models/tf1_e4814c38/ebc4b58119a350d837858a93.mdl"
+global const asset DEMETER_BIRMINGHAM_SPACE_CLUSTERA1000X = $"models/tf1_e4814c38/975f07e48a616500ad60eead.mdl"
+global const asset DEMETER_IMC_CARRIER_SPACE_CLUSTERA_1000X = $"models/tf1_e4814c38/be0d1129b41386c70ff9e196.mdl"
+global const asset DEMETER_IMC_CARRIER_SPACE_CLUSTERB_1000X = $"models/tf1_e4814c38/7a56f9257e88e1df07c5d4bf.mdl"
+global const asset DEMETER_IMC_CARRIER_SPACE_CLUSTERC_1000X = $"models/tf1_e4814c38/cfa3e74580b1e9d8367fbe31.mdl"
+global const asset DEMETER_SHIP_WALLACE_CLUSTERA_1000X = $"models/tf1_e4814c38/793db7077af12291b5ec6772.mdl"
+global const asset DEMETER_SHIP_WALLACE_CLUSTERB_1000X = $"models/tf1_e4814c38/25f339547a09fcc0666da6b4.mdl"
+global const asset DEMETER_SHIP_WALLACE_CLUSTERC_1000X = $"models/tf1_e4814c38/3eddde989ce3417c3e8a08f6.mdl"
+
+void function DemeterFleet_Precache()
+{
+    if ( GetMapName() != "mp_tf1_o2" )
+        return
+    PrecacheModel( DEMETER_ANNAPOLIS_FLEETSCALE_1000X )
+    PrecacheModel( DEMETER_CAPITAL_SHIP_ARGO_1000X )
+    PrecacheModel( DEMETER_REDEYE_SPACE_CLUSTERA1000X )
+    PrecacheModel( DEMETER_REDEYE_SPACE_CLUSTERB1000X )
+    PrecacheModel( DEMETER_REDEYE_SPACE_CLUSTERC1000X )
+    PrecacheModel( DEMETER_BIRMINGHAM_SPACE_CLUSTERA1000X )
+    PrecacheModel( DEMETER_IMC_CARRIER_SPACE_CLUSTERA_1000X )
+    PrecacheModel( DEMETER_IMC_CARRIER_SPACE_CLUSTERB_1000X )
+    PrecacheModel( DEMETER_IMC_CARRIER_SPACE_CLUSTERC_1000X )
+    PrecacheModel( DEMETER_SHIP_WALLACE_CLUSTERA_1000X )
+    PrecacheModel( DEMETER_SHIP_WALLACE_CLUSTERB_1000X )
+    PrecacheModel( DEMETER_SHIP_WALLACE_CLUSTERC_1000X )
+}

@@ -1,0 +1,70 @@
+{
+  "Name": "TF1.Boneyard",
+  "Version": "1.0.0",
+  "LoadPriority": 200,
+  "RequiredOnClient": true,
+  "Description": "Titanfall 1 port of the map Boneyard in Titanfall 2",
+  "Scripts": [
+    {
+      "Path": "lobby/sh_mp_tf1_boneyard.gnut",
+      "RunOn": "( CLIENT || SERVER ) && MP",
+      "ClientCallback": {
+        "Before": "TF1Port_mp_tf1_boneyard_Register"
+      },
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_boneyard_Register"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_boneyard_lighting.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "After": "TF1Port_mp_tf1_boneyard_Init",
+        "Destroy": "TF1Port_mp_tf1_boneyard_Shutdown"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_boneyard_turrets.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_boneyard_Turrets_Precache",
+        "After": "TF1Port_mp_tf1_boneyard_Turrets_Init"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_boneyard_lifecycle.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Port_mp_tf1_boneyard_ServerInit"
+      }
+    },
+    {
+      "Path": "sh_mp_tf1_boneyard_wildlife.gnut",
+      "RunOn": "( CLIENT || SERVER ) && MP",
+      "ClientCallback": {
+        "Before": "BoneyardWildlife_Precache"
+      },
+      "ServerCallback": {
+        "Before": "BoneyardWildlife_Precache"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_boneyard_wildlife.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "After": "BoneyardWildlife_Init",
+        "Destroy": "BoneyardWildlife_Shutdown"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_boneyard_evac.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Evac_mp_tf1_boneyard_Init"
+      }
+    }
+  ],
+  "Localisation": [
+    "resource/names_mp_tf1_boneyard_%language%.txt"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "Name": "TF1.Corporate",
+  "Version": "1.0.0",
+  "LoadPriority": 200,
+  "RequiredOnClient": true,
+  "Description": "Titanfall 1 port of the map Corporate in Titanfall 2",
+  "Scripts": [
+    {
+      "Path": "lobby/sh_mp_tf1_corporate.gnut",
+      "RunOn": "( CLIENT || SERVER ) && MP",
+      "ClientCallback": {
+        "Before": "TF1Port_mp_tf1_corporate_Register"
+      },
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_corporate_Register"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_corporate_lighting.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "After": "TF1Port_mp_tf1_corporate_Init",
+        "Destroy": "TF1Port_mp_tf1_corporate_Shutdown"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_corporate_native_audio.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "After": "TF1Port_mp_tf1_corporate_NativeAudio_Init",
+        "Destroy": "TF1Port_mp_tf1_corporate_NativeAudio_Shutdown"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_corporate_native_soundscape.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "After": "TF1Port_mp_tf1_corporate_NativeSoundscape_Init",
+        "Destroy": "TF1Port_mp_tf1_corporate_NativeSoundscape_Shutdown"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_corporate_lifecycle.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Port_mp_tf1_corporate_ServerInit"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_corporate_evac.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Evac_mp_tf1_corporate_Init"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_corporate_fastball.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "CorporateFastball_Init"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_corporate_tube_glass.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "After": "CorporateTubeGlass_Init"
+      }
+    }
+  ],
+  "Localisation": [
+    "resource/names_mp_tf1_corporate_%language%.txt"
+  ]
+}

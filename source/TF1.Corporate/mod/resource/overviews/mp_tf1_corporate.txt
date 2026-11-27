@@ -1,0 +1,14 @@
+"mp_tf1_corporate"
+{
+ assets
+ {
+ minimap overviews/mp_tf1_corporate
+ }
+ pos_x -3529
+ pos_y 5378
+ scale 10.000
+ displayDist 2048
+ threatMaxDist 1400
+ threatNearDist 420
+ threatFarDist 1260
+}

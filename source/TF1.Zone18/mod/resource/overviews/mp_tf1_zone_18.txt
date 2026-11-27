@@ -1,0 +1,14 @@
+"mp_tf1_zone_18"
+{
+ assets
+ {
+ minimap overviews/mp_tf1_zone_18
+ }
+ pos_x -4741
+ pos_y 3548
+ scale 9.000
+ displayDist 2048
+ threatMaxDist 1400
+ threatNearDist 420
+ threatFarDist 1260
+}

@@ -1,0 +1,44 @@
+{
+  "Name": "TF1.Backwater",
+  "Version": "1.0.0",
+  "LoadPriority": 200,
+  "RequiredOnClient": true,
+  "Description": "Titanfall 1 port of the map Backwater in Titanfall 2",
+  "Scripts": [
+    {
+      "Path": "lobby/sh_mp_tf1_backwater.gnut",
+      "RunOn": "( CLIENT || SERVER ) && MP",
+      "ClientCallback": {
+        "Before": "TF1Port_mp_tf1_backwater_Register"
+      },
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_backwater_Register"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_backwater_lighting.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "After": "TF1Port_mp_tf1_backwater_Init",
+        "Destroy": "TF1Port_mp_tf1_backwater_Shutdown"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_backwater_lifecycle.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Port_mp_tf1_backwater_ServerInit"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_backwater_evac.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Evac_mp_tf1_backwater_Init"
+      }
+    }
+  ],
+  "Localisation": [
+    "resource/names_mp_tf1_backwater_%language%.txt"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "Aliases": {
+    "mp_tf1_smugglers_cove_loadscreen.rpak": "mp_tf1_smugglers_cove_art_loadscreen.rpak"
+  },
+  "mp_tf1_smugglers_cove_preview.rpak": "^mp_lobby$"
+}

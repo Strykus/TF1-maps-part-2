@@ -1,0 +1,12 @@
+global function BoneyardWildlife_Precache
+
+global const asset BONEYARD_LEV = $"models/tf1_4e5e7fa7/f20a4bb13d8ad94f0cde631b.mdl"
+global const asset BONEYARD_FLYER = $"models/tf1_4e5e7fa7/520a81ca6320adc2dce68dd1.mdl"
+
+void function BoneyardWildlife_Precache()
+{
+    if ( GetMapName() != "mp_tf1_boneyard" )
+        return
+    PrecacheModel( BONEYARD_LEV )
+    PrecacheModel( BONEYARD_FLYER )
+}

@@ -1,0 +1,14 @@
+"mp_tf1_backwater"
+{
+ assets
+ {
+ minimap overviews/mp_tf1_backwater
+ }
+ pos_x -3829
+ pos_y 4087
+ scale 11
+ displayDist 2048
+ threatMaxDist 1400
+ threatNearDist 420
+ threatFarDist 1260
+}

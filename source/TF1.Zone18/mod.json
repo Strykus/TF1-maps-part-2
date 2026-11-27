@@ -1,0 +1,44 @@
+{
+  "Name": "TF1 Zone 18",
+  "Version": "1.0.0",
+  "LoadPriority": 200,
+  "RequiredOnClient": true,
+  "Description": "Titanfall 1 port of the map Zone 18 in Titanfall 2",
+  "Scripts": [
+    {
+      "Path": "ui_mp_tf1_zone_18_register.nut",
+      "RunOn": "( CLIENT || SERVER ) && MP",
+      "ClientCallback": {
+        "Before": "TF1Port_mp_tf1_zone_18_Register"
+      },
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_zone_18_Register"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_zone_18_lighting.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "After": "TF1Port_mp_tf1_zone_18_Init",
+        "Destroy": "TF1Port_mp_tf1_zone_18_Shutdown"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_zone_18_lifecycle.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Port_mp_tf1_zone_18_ServerInit"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_zone_18_evac.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Evac_mp_tf1_zone_18_Init"
+      }
+    }
+  ],
+  "Localisation": [
+    "resource/names_mp_tf1_zone_18_%language%.txt"
+  ]
+}

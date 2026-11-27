@@ -1,0 +1,90 @@
+{
+  "Name": "TF1.O2",
+  "Version": "1.0.0",
+  "LoadPriority": 200,
+  "RequiredOnClient": true,
+  "Description": "Titanfall 1 port of the map Demeter in Titanfall 2",
+  "Scripts": [
+    {
+      "Path": "lobby/sh_mp_tf1_o2.gnut",
+      "RunOn": "( CLIENT || SERVER ) && MP",
+      "ClientCallback": {
+        "Before": "TF1Port_mp_tf1_o2_Register"
+      },
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_o2_Register"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_o2_lighting.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "After": "TF1Port_mp_tf1_o2_Init",
+        "Destroy": "TF1Port_mp_tf1_o2_Shutdown"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_o2_turrets.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_o2_Turrets_Precache",
+        "After": "TF1Port_mp_tf1_o2_Turrets_Init"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_o2_native_audio.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "After": "TF1Port_mp_tf1_o2_NativeAudio_Init",
+        "Destroy": "TF1Port_mp_tf1_o2_NativeAudio_Shutdown"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_o2_native_soundscape.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "After": "TF1Port_mp_tf1_o2_NativeSoundscape_Init",
+        "Destroy": "TF1Port_mp_tf1_o2_NativeSoundscape_Shutdown"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_o2_lifecycle.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Port_mp_tf1_o2_ServerInit"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_o2_evac.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Evac_mp_tf1_o2_Init"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_o2_fastball.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "DemeterFastball_Init"
+      }
+    },
+    {
+      "Path": "sh_mp_tf1_o2_fleet_models.gnut",
+      "RunOn": "( CLIENT || SERVER ) && MP",
+      "ServerCallback": {
+        "Before": "DemeterFleet_Precache"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_o2_fleet.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "After": "DemeterFleet_Init",
+        "Destroy": "DemeterFleet_Shutdown"
+      }
+    }
+  ],
+  "Localisation": [
+    "resource/names_mp_tf1_o2_%language%.txt"
+  ]
+}

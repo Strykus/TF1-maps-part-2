@@ -1,0 +1,52 @@
+{
+  "Name": "TF1.SmugglersCove",
+  "Version": "1.0.0",
+  "LoadPriority": 203,
+  "RequiredOnClient": true,
+  "Description": "Titanfall 1 port of the map Smuggler's Cove in Titanfall 2",
+  "Scripts": [
+    {
+      "Path": "lobby/sh_mp_tf1_smugglers_cove.gnut",
+      "RunOn": "( CLIENT || SERVER ) && MP",
+      "ClientCallback": {
+        "Before": "TF1Port_mp_tf1_smugglers_cove_Register"
+      },
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_smugglers_cove_Register"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_smugglers_cove_lighting.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "After": "TF1Port_mp_tf1_smugglers_cove_Init",
+        "Destroy": "TF1Port_mp_tf1_smugglers_cove_Shutdown"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_smugglers_cove_turrets.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_smugglers_cove_Turrets_Precache",
+        "After": "TF1Port_mp_tf1_smugglers_cove_Turrets_Init"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_smugglers_cove_lifecycle.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Port_mp_tf1_smugglers_cove_ServerInit"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_smugglers_cove_evac.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Evac_mp_tf1_smugglers_cove_Init"
+      }
+    }
+  ],
+  "Localisation": [
+    "resource/names_mp_tf1_smugglers_cove_%language%.txt"
+  ]
+}

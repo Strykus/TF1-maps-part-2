@@ -1,0 +1,7 @@
+{
+  "Aliases": {
+    "mp_tf1_o2_loadscreen.rpak": "mp_tf1_o2_art_loadscreen.rpak",
+    "mp_tf1_o2.rpak": "mp_coliseum.rpak"
+  },
+  "mp_tf1_o2_preview.rpak": "^mp_lobby$"
+}
