@@ -46,5 +46,29 @@
     "version": "1.0.0",
     "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Zone_18-1.0.0.zip",
     "sha256": "1f4aec2f412f74c5c69de5c75a76989e15caa475819b695fa24f5007b52d3b96"
+  },
+  {
+    "package": "TF1_Dig_Site",
+    "mod": "TF1 Dig Site",
+    "map": "mp_tf1_harmony_mines",
+    "version": "1.0.1",
+    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Dig_Site-1.0.1.zip",
+    "sha256": "a9ae51509e936ac5199168d94046fd3b2f6de4de0c7a3b0dc85468a9fb006361"
+  },
+  {
+    "package": "TF1_Haven",
+    "mod": "Avalar.TF1.Haven",
+    "map": "mp_tf1_haven",
+    "version": "1.0.1",
+    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Haven-1.0.1.zip",
+    "sha256": "fe02e5b8416476325a23d338277f05fdfc28e4ddea975300ccf25f7db7d51ac5"
+  },
+  {
+    "package": "TF1_TrainingGround",
+    "mod": "TF1.TrainingGround",
+    "map": "mp_tf1_training_ground",
+    "version": "1.0.1",
+    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_TrainingGround-1.0.1.zip",
+    "sha256": "10e701a146aa693f5e0a5ca29b9b39ce8465f477471bfe490458a627328f124f"
   }
 ]
