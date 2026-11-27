@@ -1,59 +1,43 @@
 [
   {
     "package": "TF1_Backwater",
-    "mod": "TF1.Backwater",
+    "mod": "Avalar.TF1.Backwater",
     "map": "mp_tf1_backwater",
-    "version": "1.0.0",
-    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Backwater-1.0.0.zip",
-    "sha256": "662d0ef8015cb43410686ea22d970d46b85ec75d10a584e6f4d1a76057d71448"
+    "version": "1.0.2",
+    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Backwater-1.0.2.zip",
+    "sha256": "ea25c9e2d7179875bfdef61c3489494118e726016c3ddc6f929b411afe2c8294"
   },
   {
     "package": "TF1_Boneyard",
-    "mod": "TF1.Boneyard",
+    "mod": "Avalar.TF1.Boneyard",
     "map": "mp_tf1_boneyard",
-    "version": "1.0.0",
-    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Boneyard-1.0.0.zip",
-    "sha256": "bf7508ceed4db950cc3a56d3554e99c759ef1de15745de6bc07468433e6d2484"
+    "version": "1.0.2",
+    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Boneyard-1.0.2.zip",
+    "sha256": "c7e702ac1b0cc0c47e12a18092c1b660ae6f006981230e1f17cf70590ebbeaf0"
   },
   {
     "package": "TF1_Corporate",
-    "mod": "TF1.Corporate",
+    "mod": "Avalar.TF1.Corporate",
     "map": "mp_tf1_corporate",
-    "version": "1.0.0",
-    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Corporate-1.0.0.zip",
-    "sha256": "c01261f77f55326e57bb6e9cf21a7e8c83ac056bc51d20cd7d6defef5fbfcde5"
+    "version": "1.0.2",
+    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Corporate-1.0.2.zip",
+    "sha256": "1dad981d99b3132d0540bb216ece643b221f7b59e37e0ca05d1e9730ba0f4675"
   },
   {
     "package": "TF1_Demeter",
-    "mod": "TF1.O2",
+    "mod": "Avalar.TF1.O2",
     "map": "mp_tf1_o2",
-    "version": "1.0.0",
-    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Demeter-1.0.0.zip",
-    "sha256": "292fc9eb7475dc0ea8e45661159770a539511e0d05231d37c19023406e5cad8d"
-  },
-  {
-    "package": "TF1_Smugglers_Cove",
-    "mod": "TF1.SmugglersCove",
-    "map": "mp_tf1_smugglers_cove",
-    "version": "1.0.0",
-    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Smugglers_Cove-1.0.0.zip",
-    "sha256": "ea0f15640f9704ccd4ea0c1bf482dff58d94ccee4f77a02be1b6131d47ade6b2"
-  },
-  {
-    "package": "TF1_Zone_18",
-    "mod": "TF1 Zone 18",
-    "map": "mp_tf1_zone_18",
-    "version": "1.0.0",
-    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Zone_18-1.0.0.zip",
-    "sha256": "1f4aec2f412f74c5c69de5c75a76989e15caa475819b695fa24f5007b52d3b96"
+    "version": "1.0.2",
+    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Demeter-1.0.2.zip",
+    "sha256": "036f9613bcfc48d571ca4c891c491a875d926f9341927fd821637ec102e92c9f"
   },
   {
     "package": "TF1_Dig_Site",
-    "mod": "TF1 Dig Site",
+    "mod": "Avalar.TF1.DigSite",
     "map": "mp_tf1_harmony_mines",
-    "version": "1.0.1",
-    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Dig_Site-1.0.1.zip",
-    "sha256": "a9ae51509e936ac5199168d94046fd3b2f6de4de0c7a3b0dc85468a9fb006361"
+    "version": "1.0.2",
+    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Dig_Site-1.0.2.zip",
+    "sha256": "978f59ac898e23622032f3e3e7ba074ca40464f0fab01d6b3ba2c4d7bc6b0bb3"
   },
   {
     "package": "TF1_Haven",
@@ -64,11 +48,27 @@
     "sha256": "fe02e5b8416476325a23d338277f05fdfc28e4ddea975300ccf25f7db7d51ac5"
   },
   {
+    "package": "TF1_Smugglers_Cove",
+    "mod": "Avalar.TF1.SmugglersCove",
+    "map": "mp_tf1_smugglers_cove",
+    "version": "1.0.2",
+    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Smugglers_Cove-1.0.2.zip",
+    "sha256": "8787e5a5c13a5a8dd706923be8fbab91ced7af9ffd08db4439fca9b65fe7645a"
+  },
+  {
     "package": "TF1_TrainingGround",
-    "mod": "TF1.TrainingGround",
+    "mod": "Avalar.TF1.TrainingGround",
     "map": "mp_tf1_training_ground",
-    "version": "1.0.1",
-    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_TrainingGround-1.0.1.zip",
-    "sha256": "10e701a146aa693f5e0a5ca29b9b39ce8465f477471bfe490458a627328f124f"
+    "version": "1.0.2",
+    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_TrainingGround-1.0.2.zip",
+    "sha256": "4640f0cb4edb10e57acb2bb23e754390d71092a574ecec7f647d80b2f3b60c13"
+  },
+  {
+    "package": "TF1_Zone_18",
+    "mod": "Avalar.TF1.Zone18",
+    "map": "mp_tf1_zone_18",
+    "version": "1.0.2",
+    "url": "https://ccdn.thunderstore.io/live/repository/packages/Avalar-TF1_Zone_18-1.0.2.zip",
+    "sha256": "d6a0e73a7adc8ff4f05b7faa9a634a947dae8b56712f1619cfa5038c7c601195"
   }
 ]

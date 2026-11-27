@@ -1,6 +1,6 @@
 {
-  "Name": "TF1.Corporate",
-  "Version": "1.0.0",
+  "Name": "Avalar.TF1.Corporate",
+  "Version": "1.0.2",
   "LoadPriority": 200,
   "RequiredOnClient": true,
   "Description": "Titanfall 1 port of the map Corporate in Titanfall 2",
