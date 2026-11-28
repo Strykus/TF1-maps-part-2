@@ -27,3 +27,7 @@ Console map name: `mp_tf1_boneyard`
 
 
 [TF1 Maps project](https://github.com/Strykus/TF1-maps)
+
+## Packaging for 1.0.4
+
+The static drop pod model at `models/tf1_4e5e7fa7/e1a981f342479372e2e162ce.mdl` is shipped in the loose `mod/models` directory. The VPK index omits this model. The compiled model bytes match 1.0.3.
