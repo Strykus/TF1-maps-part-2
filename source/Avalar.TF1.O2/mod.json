@@ -1,6 +1,6 @@
 {
   "Name": "Avalar.TF1.O2",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "LoadPriority": 200,
   "RequiredOnClient": true,
   "Description": "Titanfall 1 port of the map Demeter in Titanfall 2",
@@ -29,22 +29,6 @@
       "ServerCallback": {
         "Before": "TF1Port_mp_tf1_o2_Turrets_Precache",
         "After": "TF1Port_mp_tf1_o2_Turrets_Init"
-      }
-    },
-    {
-      "Path": "cl_mp_tf1_o2_native_audio.nut",
-      "RunOn": "CLIENT && MP",
-      "ClientCallback": {
-        "After": "TF1Port_mp_tf1_o2_NativeAudio_Init",
-        "Destroy": "TF1Port_mp_tf1_o2_NativeAudio_Shutdown"
-      }
-    },
-    {
-      "Path": "cl_mp_tf1_o2_native_soundscape.nut",
-      "RunOn": "CLIENT && MP",
-      "ClientCallback": {
-        "After": "TF1Port_mp_tf1_o2_NativeSoundscape_Init",
-        "Destroy": "TF1Port_mp_tf1_o2_NativeSoundscape_Shutdown"
       }
     },
     {
