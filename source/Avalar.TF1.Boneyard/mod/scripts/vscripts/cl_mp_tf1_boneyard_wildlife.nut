@@ -2157,7 +2157,11 @@ void function BoneyardWildlife_Run()
         progress = ( progress * progress + progress ) * 0.5
         foreach ( group, route in routes )
         {
-            int target = maxint( initial[group], int( ceil( progress * route.len() ) ) )
+            // TF1 filled every route (66 flyers by the end). The flyer has 181 bones and TF2 sets up the bones
+            // of all animated models from one shared budget: past a few dozen flyers (fewer while a VDU camera
+            // draws the scene a second time) other models get broken bones, stretched polygons and a missing
+            // viewmodel. A sixth of each route keeps the flocks (12 at most) inside it.
+            int target = maxint( initial[group], int( ceil( progress * route.len() * 0.15 ) ) )
             if ( counts[group] >= target )
                 continue
             int i = counts[group]
