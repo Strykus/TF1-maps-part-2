@@ -1,6 +1,5 @@
 {
-  "Aliases": {
-    "mp_tf1_backwater_loadscreen.rpak": "mp_tf1_backwater_art_loadscreen.rpak"
-  },
-  "mp_tf1_backwater_preview.rpak": "^mp_lobby$"
+    "Aliases":  {
+                    "mp_tf1_backwater_loadscreen.rpak":  "mp_tf1_backwater_art_loadscreen.rpak"
+                }
 }

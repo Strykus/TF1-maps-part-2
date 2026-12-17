@@ -1,6 +1,5 @@
 {
-  "Aliases": {
-    "mp_tf1_zone_18_loadscreen.rpak": "mp_tf1_zone_18_art_loadscreen.rpak"
-  },
-  "mp_tf1_zone_18_preview.rpak": "^mp_lobby$"
+    "Aliases":  {
+                    "mp_tf1_zone_18_loadscreen.rpak":  "mp_tf1_zone_18_art_loadscreen.rpak"
+                }
 }
