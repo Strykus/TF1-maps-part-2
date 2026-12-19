@@ -1,3 +1,11 @@
+## 1.0.8
+
+- AI jumps and climbs for grunts, spectres, stalkers and ticks: 1011 jump links (there were none before).
+- AI jumps for Reapers: 21 jump links (there were none before).
+- Every jump was checked in game with AI; links no AI could cross were removed.
+- AI navigation inside out-of-bounds (death timer) zones is disabled.
+- Fixed the server freezing: some AI walk links connected areas that do not touch, which could send the engine's AI path check into an endless loop; those links were removed.
+
 ## 1.0.7
 
 - Fixed a crash when the map is loaded on a listen server (for example with the `map` console command): the map now precaches its static prop and entity models.

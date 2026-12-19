@@ -1,0 +1,9 @@
+particles_manifest
+{
+ "file" "particles/mp_tf1_smugglers_cove_env_ground_fog_fx.pcf"
+ "file" "particles/mp_tf1_smugglers_cove_env_steam_fx.pcf"
+ "file" "particles/mp_tf1_smugglers_cove_light_glows.pcf"
+ "file" "particles/mp_tf1_smugglers_cove_env_smoke_fx.pcf"
+ "file" "particles/mp_tf1_smugglers_cove_env_bird_fx.pcf"
+ "file" "particles/mp_tf1_smugglers_cove_env_sun.pcf"
+}
