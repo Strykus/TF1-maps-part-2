@@ -1,3 +1,7 @@
+
+## 1.0.9
+- Repackaged: the 1.0.8 archive used backslashes in file paths, which Linux tools could not read. No content changes.
+
 ## 1.0.8
 
 - AI jumps and climbs for grunts, spectres, stalkers and ticks: 596 jump links (there were none before).
