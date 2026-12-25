@@ -1,0 +1,113 @@
+{
+  "built": true,
+  "backend": "EmitSoundAtPosition",
+  "strategy": "runoff-stock-carriers",
+  "carriers": [
+    "Coliseum_Emit_DigitalForest",
+    "Coliseum_Emit_DomePanel_Hum"
+  ],
+  "maxActiveVoices": 32,
+  "events": 2,
+  "placements": 5,
+  "bankSampleCount": {
+    "globalSoundscape": 4,
+    "positional": 2
+  },
+  "soundscapeSourceEvents": [
+    "amb_corporate_EXT_global",
+    "amb_corporate_INT_RoomLarge",
+    "amb_corporate_INT_HalfOpen",
+    "amb_corporate_INT_ClosedRoom"
+  ],
+  "positionalSourceEvents": [
+    "amb_corporate_emitter_GreenLaserRoom",
+    "amb_fracture_waterfall_bottom2"
+  ],
+  "records": [
+    {
+      "sourceEvent": "amb_corporate_emitter_GreenLaserRoom",
+      "carrier": "Coliseum_Emit_DomePanel_Hum",
+      "radius": 1500.0,
+      "selectedSamples": [
+        "maps/corporate/emitters/amb_emit_corporate_greenlaserroom_1ch_01.wav"
+      ]
+    },
+    {
+      "sourceEvent": "amb_fracture_waterfall_bottom2",
+      "carrier": "Coliseum_Emit_DomePanel_Hum",
+      "radius": 1250.0,
+      "selectedSamples": [
+        "ambient/amb_fracture_waterfall_bottom2.wav"
+      ]
+    }
+  ],
+  "migratedPlacements": [
+    {
+      "event": "amb_corporate_emitter_greenlaserroom",
+      "origin": [
+        1769.36,
+        3483.03,
+        -398.146
+      ]
+    },
+    {
+      "event": "amb_fracture_waterfall_bottom2",
+      "origin": [
+        1931.97,
+        -757.907,
+        -836.631
+      ]
+    },
+    {
+      "event": "amb_fracture_waterfall_bottom2",
+      "origin": [
+        4094.84,
+        1465.76,
+        -1008.0
+      ]
+    },
+    {
+      "event": "amb_corporate_emitter_greenlaserroom",
+      "origin": [
+        1063.16,
+        3498.09,
+        -402.234
+      ]
+    },
+    {
+      "event": "amb_corporate_emitter_greenlaserroom",
+      "origin": [
+        2224.88,
+        3449.13,
+        -387.359
+      ]
+    }
+  ],
+  "gain": 2.0,
+  "PCMBytesPreserved": true,
+  "runtimeVerified": false,
+  "hearingAcceptancePending": true,
+  "nativeSoundscape": {
+    "built": true,
+    "events": 4,
+    "regions": 1,
+    "carrier": "Coliseum_Emit_DigitalForest",
+    "gain": 4.0,
+    "downmixedToMono": true,
+    "sourceEvents": [
+      "amb_corporate_EXT_global",
+      "amb_corporate_INT_RoomLarge",
+      "amb_corporate_INT_HalfOpen",
+      "amb_corporate_INT_ClosedRoom"
+    ],
+    "sampleCount": 4
+  },
+  "removeFiles": [],
+  "limitations": [
+    "Runoff carrier overrides are profile-global; keep this map in its own test profile",
+    "All positional TF1 loop samples share the positional Runoff carrier and play sequentially; exact per-family region/mixer switching is not represented",
+    "All looping omni beds share the global Runoff carrier and play sequentially; exact per-region switching is not represented",
+    "Global bed is listener-positioned to avoid a map-origin attenuation miss",
+    "Unreferenced one-shots such as birdflock remain preserved-only"
+  ]
+}

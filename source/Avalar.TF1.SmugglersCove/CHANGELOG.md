@@ -1,4 +1,7 @@
 
+## 1.0.10
+- Fixed see-through walls: the band of wall above the neon signs on two sides of the central building let the room behind it show through, and the car adverts on the escalators were invisible. Their material was drawn as a decal without depth; it is now drawn as a normal solid surface.
+
 ## 1.0.9
 - Repackaged: the 1.0.8 archive used backslashes in file paths, which Linux tools could not read. No content changes.
 

@@ -11,17 +11,17 @@
     "package": "TF1_Boneyard",
     "mod": "Avalar.TF1.Boneyard",
     "map": "mp_tf1_boneyard",
-    "version": "1.0.9",
-    "url": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Boneyard-1.0.9.zip",
-    "sha256": "e4a435f8f7df05a6fef339826ee12f502fd63b9091176ceaa737f929dda5407f"
+    "version": "1.1.0",
+    "url": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Boneyard-1.1.0.zip",
+    "sha256": "0c8338ae62cc17584a67a59d6d5e71ee5fb96ad94d773fc6f1c46cdfd9ec59e5"
   },
   {
     "package": "TF1_Corporate",
     "mod": "Avalar.TF1.Corporate",
     "map": "mp_tf1_corporate",
-    "version": "1.0.7",
-    "url": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Corporate-1.0.7.zip",
-    "sha256": "ef0ce4966cb580d52d1c0b68044f5c9473f9f3b976be8e01ae1d54e065af1c8d"
+    "version": "1.0.8",
+    "url": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Corporate-1.0.8.zip",
+    "sha256": "be84afb4524b42b6af44efba5a351cf087bc057ef36a439061cc8d5c3980b400"
   },
   {
     "package": "TF1_Demeter",
@@ -51,9 +51,9 @@
     "package": "TF1_Smugglers_Cove",
     "mod": "Avalar.TF1.SmugglersCove",
     "map": "mp_tf1_smugglers_cove",
-    "version": "1.0.9",
-    "url": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Smugglers_Cove-1.0.9.zip",
-    "sha256": "8126865c39d840b9e552518af22e8c8a1ec6683aff8645da2afdb0be36a210fe"
+    "version": "1.0.10",
+    "url": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Smugglers_Cove-1.0.10.zip",
+    "sha256": "5ae2e69483cf8f8e31def4e836a98e538718b6895f04a86cb0fcf6d9cb00452e"
   },
   {
     "package": "TF1_TrainingGround",

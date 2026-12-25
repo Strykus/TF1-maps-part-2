@@ -1,3 +1,6 @@
+## 1.1.0
+
+- Fixed a client crash when Boneyard is the first map loaded after the game starts: three models over 1 MB were listed in the VPK as a single block.
 
 ## 1.0.9
 - Repackaged: the 1.0.8 archive used backslashes in file paths, which Linux tools could not read. No content changes.
